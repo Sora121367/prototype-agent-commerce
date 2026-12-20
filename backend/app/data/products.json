@@ -1,0 +1,1523 @@
+[
+  {
+    "id": "p001",
+    "name": "Classic Canvas Low-Top",
+    "category": "shoes",
+    "subcategory": "sneakers",
+    "gender": "unisex",
+    "color": "white",
+    "price": 55.99,
+    "description": "Lightweight canvas sneaker with a rubber sole. Easy everyday shoe.",
+    "tags": [
+      "casual",
+      "everyday",
+      "canvas",
+      "summer"
+    ],
+    "image": "/images/p001.svg",
+    "variants": [
+      {
+        "size": "39",
+        "stock": 5
+      },
+      {
+        "size": "40",
+        "stock": 2
+      },
+      {
+        "size": "41",
+        "stock": 6
+      },
+      {
+        "size": "42",
+        "stock": 1
+      },
+      {
+        "size": "43",
+        "stock": 0
+      },
+      {
+        "size": "44",
+        "stock": 3
+      }
+    ]
+  },
+  {
+    "id": "p002",
+    "name": "Court White Trainer",
+    "category": "shoes",
+    "subcategory": "sneakers",
+    "gender": "men",
+    "color": "white",
+    "price": 57.5,
+    "description": "Smooth faux-leather sneaker with a cushioned insole. Clean look for daily wear.",
+    "tags": [
+      "casual",
+      "leather-look",
+      "everyday"
+    ],
+    "image": "/images/p002.svg",
+    "variants": [
+      {
+        "size": "39",
+        "stock": 1
+      },
+      {
+        "size": "40",
+        "stock": 0
+      },
+      {
+        "size": "41",
+        "stock": 3
+      },
+      {
+        "size": "42",
+        "stock": 4
+      },
+      {
+        "size": "43",
+        "stock": 5
+      },
+      {
+        "size": "44",
+        "stock": 4
+      }
+    ]
+  },
+  {
+    "id": "p003",
+    "name": "Street Lace Sneaker",
+    "category": "shoes",
+    "subcategory": "sneakers",
+    "gender": "women",
+    "color": "white",
+    "price": 59.0,
+    "description": "Canvas upper with a flat rubber outsole. Light and easy to pair.",
+    "tags": [
+      "casual",
+      "canvas",
+      "spring"
+    ],
+    "image": "/images/p003.svg",
+    "variants": [
+      {
+        "size": "39",
+        "stock": 4
+      },
+      {
+        "size": "40",
+        "stock": 5
+      },
+      {
+        "size": "41",
+        "stock": 4
+      },
+      {
+        "size": "42",
+        "stock": 3
+      },
+      {
+        "size": "43",
+        "stock": 3
+      },
+      {
+        "size": "44",
+        "stock": 5
+      }
+    ]
+  },
+  {
+    "id": "p004",
+    "name": "Daily Flat Sneaker",
+    "category": "shoes",
+    "subcategory": "sneakers",
+    "gender": "women",
+    "color": "white",
+    "price": 44.99,
+    "description": "Simple cotton sneaker with a thin rubber sole. Made for short walks.",
+    "tags": [
+      "casual",
+      "cotton",
+      "summer"
+    ],
+    "image": "/images/p004.svg",
+    "variants": [
+      {
+        "size": "39",
+        "stock": 0
+      },
+      {
+        "size": "40",
+        "stock": 3
+      },
+      {
+        "size": "41",
+        "stock": 5
+      },
+      {
+        "size": "42",
+        "stock": 0
+      },
+      {
+        "size": "43",
+        "stock": 6
+      },
+      {
+        "size": "44",
+        "stock": 1
+      }
+    ]
+  },
+  {
+    "id": "p005",
+    "name": "Premium Leather Court",
+    "category": "shoes",
+    "subcategory": "sneakers",
+    "gender": "unisex",
+    "color": "white",
+    "price": 79.99,
+    "description": "Full leather sneaker with a padded collar. Durable for everyday use.",
+    "tags": [
+      "leather",
+      "premium",
+      "everyday"
+    ],
+    "image": "/images/p005.svg",
+    "variants": [
+      {
+        "size": "39",
+        "stock": 2
+      },
+      {
+        "size": "40",
+        "stock": 6
+      },
+      {
+        "size": "41",
+        "stock": 1
+      },
+      {
+        "size": "42",
+        "stock": 4
+      },
+      {
+        "size": "43",
+        "stock": 3
+      },
+      {
+        "size": "44",
+        "stock": 4
+      }
+    ]
+  },
+  {
+    "id": "p006",
+    "name": "Night Canvas Low",
+    "category": "shoes",
+    "subcategory": "sneakers",
+    "gender": "unisex",
+    "color": "black",
+    "price": 45.0,
+    "description": "Black canvas sneaker with a rubber sole. Goes with most outfits.",
+    "tags": [
+      "casual",
+      "canvas",
+      "everyday"
+    ],
+    "image": "/images/p006.svg",
+    "variants": [
+      {
+        "size": "39",
+        "stock": 0
+      },
+      {
+        "size": "40",
+        "stock": 3
+      },
+      {
+        "size": "41",
+        "stock": 4
+      },
+      {
+        "size": "42",
+        "stock": 3
+      },
+      {
+        "size": "43",
+        "stock": 4
+      },
+      {
+        "size": "44",
+        "stock": 0
+      }
+    ]
+  },
+  {
+    "id": "p007",
+    "name": "Ember Retro Sneaker",
+    "category": "shoes",
+    "subcategory": "sneakers",
+    "gender": "men",
+    "color": "red",
+    "price": 69.0,
+    "description": "Retro suede-look sneaker with a gum sole. Bold color for casual days.",
+    "tags": [
+      "retro",
+      "casual",
+      "bold"
+    ],
+    "image": "/images/p007.svg",
+    "variants": [
+      {
+        "size": "39",
+        "stock": 0
+      },
+      {
+        "size": "40",
+        "stock": 0
+      },
+      {
+        "size": "41",
+        "stock": 0
+      },
+      {
+        "size": "42",
+        "stock": 0
+      },
+      {
+        "size": "43",
+        "stock": 0
+      },
+      {
+        "size": "44",
+        "stock": 0
+      }
+    ]
+  },
+  {
+    "id": "p008",
+    "name": "Ridge Leather Boot",
+    "category": "shoes",
+    "subcategory": "boots",
+    "gender": "men",
+    "color": "black",
+    "price": 119.0,
+    "description": "Leather lace-up boot with a lugged sole. Sturdy for cold and wet days.",
+    "tags": [
+      "winter",
+      "leather",
+      "sturdy"
+    ],
+    "image": "/images/p008.svg",
+    "variants": [
+      {
+        "size": "39",
+        "stock": 3
+      },
+      {
+        "size": "40",
+        "stock": 5
+      },
+      {
+        "size": "41",
+        "stock": 2
+      },
+      {
+        "size": "42",
+        "stock": 6
+      },
+      {
+        "size": "43",
+        "stock": 1
+      },
+      {
+        "size": "44",
+        "stock": 0
+      }
+    ]
+  },
+  {
+    "id": "p009",
+    "name": "Midnight Chelsea Boot",
+    "category": "shoes",
+    "subcategory": "boots",
+    "gender": "women",
+    "color": "black",
+    "price": 94.5,
+    "description": "Slip-on ankle boot with elastic side panels. Smart and comfortable.",
+    "tags": [
+      "smart",
+      "autumn",
+      "leather-look"
+    ],
+    "image": "/images/p009.svg",
+    "variants": [
+      {
+        "size": "39",
+        "stock": 6
+      },
+      {
+        "size": "40",
+        "stock": 1
+      },
+      {
+        "size": "41",
+        "stock": 0
+      },
+      {
+        "size": "42",
+        "stock": 3
+      },
+      {
+        "size": "43",
+        "stock": 4
+      },
+      {
+        "size": "44",
+        "stock": 5
+      }
+    ]
+  },
+  {
+    "id": "p010",
+    "name": "Trail Walker Boot",
+    "category": "shoes",
+    "subcategory": "boots",
+    "gender": "men",
+    "color": "brown",
+    "price": 139.99,
+    "description": "Waterproof hiking boot with a grippy sole. Suited to trails and rain.",
+    "tags": [
+      "hiking",
+      "waterproof",
+      "outdoor"
+    ],
+    "image": "/images/p010.svg",
+    "variants": [
+      {
+        "size": "39",
+        "stock": 3
+      },
+      {
+        "size": "40",
+        "stock": 4
+      },
+      {
+        "size": "41",
+        "stock": 5
+      },
+      {
+        "size": "42",
+        "stock": 4
+      },
+      {
+        "size": "43",
+        "stock": 0
+      },
+      {
+        "size": "44",
+        "stock": 3
+      }
+    ]
+  },
+  {
+    "id": "p011",
+    "name": "Dune Suede Boot",
+    "category": "shoes",
+    "subcategory": "boots",
+    "gender": "women",
+    "color": "beige",
+    "price": 89.0,
+    "description": "Suede ankle boot with a low block heel. Soft and light for autumn.",
+    "tags": [
+      "suede",
+      "autumn",
+      "casual"
+    ],
+    "image": "/images/p011.svg",
+    "variants": [
+      {
+        "size": "39",
+        "stock": 4
+      },
+      {
+        "size": "40",
+        "stock": 0
+      },
+      {
+        "size": "41",
+        "stock": 3
+      },
+      {
+        "size": "42",
+        "stock": 5
+      },
+      {
+        "size": "43",
+        "stock": 2
+      },
+      {
+        "size": "44",
+        "stock": 6
+      }
+    ]
+  },
+  {
+    "id": "p012",
+    "name": "Beach Strap Sandal",
+    "category": "shoes",
+    "subcategory": "sandals",
+    "gender": "unisex",
+    "color": "brown",
+    "price": 29.99,
+    "description": "Adjustable strap sandal with a cork footbed. Light for summer.",
+    "tags": [
+      "summer",
+      "beach",
+      "casual"
+    ],
+    "image": "/images/p012.svg",
+    "variants": [
+      {
+        "size": "39",
+        "stock": 5
+      },
+      {
+        "size": "40",
+        "stock": 2
+      },
+      {
+        "size": "41",
+        "stock": 6
+      },
+      {
+        "size": "42",
+        "stock": 1
+      },
+      {
+        "size": "43",
+        "stock": 0
+      },
+      {
+        "size": "44",
+        "stock": 3
+      }
+    ]
+  },
+  {
+    "id": "p013",
+    "name": "Sunny Slide Sandal",
+    "category": "shoes",
+    "subcategory": "sandals",
+    "gender": "women",
+    "color": "pink",
+    "price": 24.99,
+    "description": "Soft foam slide with a wide strap. Easy pool and beach shoe.",
+    "tags": [
+      "summer",
+      "pool",
+      "foam"
+    ],
+    "image": "/images/p013.svg",
+    "variants": [
+      {
+        "size": "39",
+        "stock": 1
+      },
+      {
+        "size": "40",
+        "stock": 0
+      },
+      {
+        "size": "41",
+        "stock": 3
+      },
+      {
+        "size": "42",
+        "stock": 4
+      },
+      {
+        "size": "43",
+        "stock": 5
+      },
+      {
+        "size": "44",
+        "stock": 4
+      }
+    ]
+  },
+  {
+    "id": "p014",
+    "name": "Sand Trek Sandal",
+    "category": "shoes",
+    "subcategory": "sandals",
+    "gender": "men",
+    "color": "beige",
+    "price": 34.5,
+    "description": "Hook-and-loop sport sandal with a molded sole. Good for walking in heat.",
+    "tags": [
+      "summer",
+      "outdoor",
+      "sport"
+    ],
+    "image": "/images/p014.svg",
+    "variants": [
+      {
+        "size": "39",
+        "stock": 4
+      },
+      {
+        "size": "40",
+        "stock": 5
+      },
+      {
+        "size": "41",
+        "stock": 4
+      },
+      {
+        "size": "42",
+        "stock": 0
+      },
+      {
+        "size": "43",
+        "stock": 3
+      },
+      {
+        "size": "44",
+        "stock": 5
+      }
+    ]
+  },
+  {
+    "id": "p015",
+    "name": "Heritage Penny Loafer",
+    "category": "shoes",
+    "subcategory": "loafers",
+    "gender": "men",
+    "color": "black",
+    "price": 74.0,
+    "description": "Polished faux-leather loafer with a slim sole. Works for office or dinner.",
+    "tags": [
+      "smart",
+      "office",
+      "leather-look"
+    ],
+    "image": "/images/p015.svg",
+    "variants": [
+      {
+        "size": "39",
+        "stock": 0
+      },
+      {
+        "size": "40",
+        "stock": 3
+      },
+      {
+        "size": "41",
+        "stock": 5
+      },
+      {
+        "size": "42",
+        "stock": 2
+      },
+      {
+        "size": "43",
+        "stock": 6
+      },
+      {
+        "size": "44",
+        "stock": 1
+      }
+    ]
+  },
+  {
+    "id": "p016",
+    "name": "Walnut Driver Loafer",
+    "category": "shoes",
+    "subcategory": "loafers",
+    "gender": "men",
+    "color": "brown",
+    "price": 84.99,
+    "description": "Soft leather driving loafer with a flexible sole. Relaxed and neat.",
+    "tags": [
+      "smart",
+      "leather",
+      "casual"
+    ],
+    "image": "/images/p016.svg",
+    "variants": [
+      {
+        "size": "39",
+        "stock": 2
+      },
+      {
+        "size": "40",
+        "stock": 6
+      },
+      {
+        "size": "41",
+        "stock": 1
+      },
+      {
+        "size": "42",
+        "stock": 0
+      },
+      {
+        "size": "43",
+        "stock": 3
+      },
+      {
+        "size": "44",
+        "stock": 4
+      }
+    ]
+  },
+  {
+    "id": "p017",
+    "name": "Harbor Knit Loafer",
+    "category": "shoes",
+    "subcategory": "loafers",
+    "gender": "women",
+    "color": "navy",
+    "price": 69.0,
+    "description": "Stretch knit loafer with a cushioned footbed. Light slip-on for work.",
+    "tags": [
+      "knit",
+      "office",
+      "comfort"
+    ],
+    "image": "/images/p017.svg",
+    "variants": [
+      {
+        "size": "39",
+        "stock": 0
+      },
+      {
+        "size": "40",
+        "stock": 3
+      },
+      {
+        "size": "41",
+        "stock": 4
+      },
+      {
+        "size": "42",
+        "stock": 5
+      },
+      {
+        "size": "43",
+        "stock": 4
+      },
+      {
+        "size": "44",
+        "stock": 0
+      }
+    ]
+  },
+  {
+    "id": "p018",
+    "name": "Swift Road Runner",
+    "category": "shoes",
+    "subcategory": "running",
+    "gender": "unisex",
+    "color": "white",
+    "price": 64.99,
+    "description": "Breathable mesh running shoe with a foam midsole. Made for road runs.",
+    "tags": [
+      "running",
+      "mesh",
+      "sport"
+    ],
+    "image": "/images/p018.svg",
+    "variants": [
+      {
+        "size": "39",
+        "stock": 5
+      },
+      {
+        "size": "40",
+        "stock": 4
+      },
+      {
+        "size": "41",
+        "stock": 0
+      },
+      {
+        "size": "42",
+        "stock": 5
+      },
+      {
+        "size": "43",
+        "stock": 5
+      },
+      {
+        "size": "44",
+        "stock": 2
+      }
+    ]
+  },
+  {
+    "id": "p019",
+    "name": "Blush Pace Runner",
+    "category": "shoes",
+    "subcategory": "running",
+    "gender": "women",
+    "color": "pink",
+    "price": 54.99,
+    "description": "Lightweight mesh runner with a flexible sole. Good for short runs.",
+    "tags": [
+      "running",
+      "lightweight",
+      "sport"
+    ],
+    "image": "/images/p019.svg",
+    "variants": [
+      {
+        "size": "39",
+        "stock": 3
+      },
+      {
+        "size": "40",
+        "stock": 5
+      },
+      {
+        "size": "41",
+        "stock": 2
+      },
+      {
+        "size": "42",
+        "stock": 6
+      },
+      {
+        "size": "43",
+        "stock": 1
+      },
+      {
+        "size": "44",
+        "stock": 0
+      }
+    ]
+  },
+  {
+    "id": "p020",
+    "name": "Stone Endurance Runner",
+    "category": "shoes",
+    "subcategory": "running",
+    "gender": "men",
+    "color": "grey",
+    "price": 99.0,
+    "description": "Cushioned long-distance running shoe with extra heel support.",
+    "tags": [
+      "running",
+      "cushioned",
+      "marathon"
+    ],
+    "image": "/images/p020.svg",
+    "variants": [
+      {
+        "size": "39",
+        "stock": 6
+      },
+      {
+        "size": "40",
+        "stock": 1
+      },
+      {
+        "size": "41",
+        "stock": 0
+      },
+      {
+        "size": "42",
+        "stock": 3
+      },
+      {
+        "size": "43",
+        "stock": 4
+      },
+      {
+        "size": "44",
+        "stock": 5
+      }
+    ]
+  },
+  {
+    "id": "p021",
+    "name": "Plain Cotton Tee",
+    "category": "clothing",
+    "subcategory": "t-shirt",
+    "gender": "unisex",
+    "color": "white",
+    "price": 19.99,
+    "description": "Soft cotton crew-neck t-shirt. Everyday basic.",
+    "tags": [
+      "cotton",
+      "basic",
+      "summer"
+    ],
+    "image": "/images/p021.svg",
+    "variants": [
+      {
+        "size": "S",
+        "stock": 3
+      },
+      {
+        "size": "M",
+        "stock": 4
+      },
+      {
+        "size": "L",
+        "stock": 5
+      },
+      {
+        "size": "XL",
+        "stock": 4
+      }
+    ]
+  },
+  {
+    "id": "p022",
+    "name": "Jet Black Tee",
+    "category": "clothing",
+    "subcategory": "t-shirt",
+    "gender": "men",
+    "color": "black",
+    "price": 15.0,
+    "description": "Midweight cotton t-shirt with a regular fit. Easy to layer.",
+    "tags": [
+      "cotton",
+      "basic",
+      "everyday"
+    ],
+    "image": "/images/p022.svg",
+    "variants": [
+      {
+        "size": "S",
+        "stock": 4
+      },
+      {
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "size": "L",
+        "stock": 3
+      },
+      {
+        "size": "XL",
+        "stock": 5
+      }
+    ]
+  },
+  {
+    "id": "p023",
+    "name": "Fern Graphic Tee",
+    "category": "clothing",
+    "subcategory": "t-shirt",
+    "gender": "women",
+    "color": "green",
+    "price": 22.5,
+    "description": "Relaxed cotton tee with a small leaf print. Casual summer top.",
+    "tags": [
+      "cotton",
+      "print",
+      "summer"
+    ],
+    "image": "/images/p023.svg",
+    "variants": [
+      {
+        "size": "S",
+        "stock": 5
+      },
+      {
+        "size": "M",
+        "stock": 2
+      },
+      {
+        "size": "L",
+        "stock": 6
+      },
+      {
+        "size": "XL",
+        "stock": 1
+      }
+    ]
+  },
+  {
+    "id": "p024",
+    "name": "Harbor Fleece Hoodie",
+    "category": "clothing",
+    "subcategory": "hoodie",
+    "gender": "unisex",
+    "color": "navy",
+    "price": 49.99,
+    "description": "Brushed fleece hoodie with a kangaroo pocket. Warm for cool days.",
+    "tags": [
+      "fleece",
+      "warm",
+      "casual"
+    ],
+    "image": "/images/p024.svg",
+    "variants": [
+      {
+        "size": "S",
+        "stock": 1
+      },
+      {
+        "size": "M",
+        "stock": 4
+      },
+      {
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "size": "XL",
+        "stock": 4
+      }
+    ]
+  },
+  {
+    "id": "p025",
+    "name": "Cloud Zip Hoodie",
+    "category": "clothing",
+    "subcategory": "hoodie",
+    "gender": "men",
+    "color": "grey",
+    "price": 54.0,
+    "description": "Cotton-blend zip hoodie with a soft lining. Easy layering piece.",
+    "tags": [
+      "cotton",
+      "layering",
+      "autumn"
+    ],
+    "image": "/images/p025.svg",
+    "variants": [
+      {
+        "size": "S",
+        "stock": 4
+      },
+      {
+        "size": "M",
+        "stock": 5
+      },
+      {
+        "size": "L",
+        "stock": 4
+      },
+      {
+        "size": "XL",
+        "stock": 0
+      }
+    ]
+  },
+  {
+    "id": "p026",
+    "name": "Brick Pullover Hoodie",
+    "category": "clothing",
+    "subcategory": "hoodie",
+    "gender": "women",
+    "color": "red",
+    "price": 44.99,
+    "description": "Heavy cotton pullover hoodie with a drawstring hood. Warm and relaxed.",
+    "tags": [
+      "warm",
+      "cotton",
+      "winter"
+    ],
+    "image": "/images/p026.svg",
+    "variants": [
+      {
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "size": "M",
+        "stock": 3
+      },
+      {
+        "size": "L",
+        "stock": 5
+      },
+      {
+        "size": "XL",
+        "stock": 2
+      }
+    ]
+  },
+  {
+    "id": "p027",
+    "name": "Indigo Straight Jeans",
+    "category": "clothing",
+    "subcategory": "jeans",
+    "gender": "men",
+    "color": "blue",
+    "price": 34.99,
+    "description": "Straight-leg cotton denim jeans with a mid rise. Everyday pair.",
+    "tags": [
+      "denim",
+      "straight",
+      "everyday"
+    ],
+    "image": "/images/p027.svg",
+    "variants": [
+      {
+        "size": "S",
+        "stock": 2
+      },
+      {
+        "size": "M",
+        "stock": 6
+      },
+      {
+        "size": "L",
+        "stock": 1
+      },
+      {
+        "size": "XL",
+        "stock": 0
+      }
+    ]
+  },
+  {
+    "id": "p028",
+    "name": "Coal Slim Jeans",
+    "category": "clothing",
+    "subcategory": "jeans",
+    "gender": "women",
+    "color": "black",
+    "price": 38.5,
+    "description": "Stretch denim slim jeans with a high waist. Comfortable all day.",
+    "tags": [
+      "denim",
+      "stretch",
+      "slim"
+    ],
+    "image": "/images/p028.svg",
+    "variants": [
+      {
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "size": "M",
+        "stock": 3
+      },
+      {
+        "size": "L",
+        "stock": 4
+      },
+      {
+        "size": "XL",
+        "stock": 5
+      }
+    ]
+  },
+  {
+    "id": "p029",
+    "name": "Deep Navy Jeans",
+    "category": "clothing",
+    "subcategory": "jeans",
+    "gender": "men",
+    "color": "navy",
+    "price": 64.99,
+    "description": "Dark rinse cotton denim jeans with a tapered leg. Smart casual.",
+    "tags": [
+      "denim",
+      "tapered",
+      "smart"
+    ],
+    "image": "/images/p029.svg",
+    "variants": [
+      {
+        "size": "S",
+        "stock": 5
+      },
+      {
+        "size": "M",
+        "stock": 4
+      },
+      {
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "size": "XL",
+        "stock": 3
+      }
+    ]
+  },
+  {
+    "id": "p030",
+    "name": "Forest Field Jacket",
+    "category": "clothing",
+    "subcategory": "jacket",
+    "gender": "men",
+    "color": "green",
+    "price": 129.99,
+    "description": "Cotton canvas field jacket with four pockets. Light cover for spring.",
+    "tags": [
+      "spring",
+      "cotton",
+      "outdoor"
+    ],
+    "image": "/images/p030.svg",
+    "variants": [
+      {
+        "size": "S",
+        "stock": 3
+      },
+      {
+        "size": "M",
+        "stock": 5
+      },
+      {
+        "size": "L",
+        "stock": 2
+      },
+      {
+        "size": "XL",
+        "stock": 6
+      }
+    ]
+  },
+  {
+    "id": "p031",
+    "name": "Midnight Bomber Jacket",
+    "category": "clothing",
+    "subcategory": "jacket",
+    "gender": "unisex",
+    "color": "black",
+    "price": 179.0,
+    "description": "Padded nylon bomber jacket with ribbed cuffs. Warm for winter.",
+    "tags": [
+      "winter",
+      "warm",
+      "nylon"
+    ],
+    "image": "/images/p031.svg",
+    "variants": [
+      {
+        "size": "S",
+        "stock": 6
+      },
+      {
+        "size": "M",
+        "stock": 1
+      },
+      {
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "size": "XL",
+        "stock": 3
+      }
+    ]
+  },
+  {
+    "id": "p032",
+    "name": "Sandstone Rain Jacket",
+    "category": "clothing",
+    "subcategory": "jacket",
+    "gender": "women",
+    "color": "beige",
+    "price": 89.99,
+    "description": "Water-resistant shell jacket with an adjustable hood. Packs small.",
+    "tags": [
+      "rain",
+      "light",
+      "outdoor"
+    ],
+    "image": "/images/p032.svg",
+    "variants": [
+      {
+        "size": "S",
+        "stock": 3
+      },
+      {
+        "size": "M",
+        "stock": 4
+      },
+      {
+        "size": "L",
+        "stock": 5
+      },
+      {
+        "size": "XL",
+        "stock": 4
+      }
+    ]
+  },
+  {
+    "id": "p033",
+    "name": "Crisp Oxford Shirt",
+    "category": "clothing",
+    "subcategory": "shirt",
+    "gender": "men",
+    "color": "white",
+    "price": 39.99,
+    "description": "Cotton oxford shirt with a button-down collar. Smart for work.",
+    "tags": [
+      "cotton",
+      "office",
+      "smart"
+    ],
+    "image": "/images/p033.svg",
+    "variants": [
+      {
+        "size": "S",
+        "stock": 4
+      },
+      {
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "size": "L",
+        "stock": 3
+      },
+      {
+        "size": "XL",
+        "stock": 5
+      }
+    ]
+  },
+  {
+    "id": "p034",
+    "name": "Sky Linen Shirt",
+    "category": "clothing",
+    "subcategory": "shirt",
+    "gender": "women",
+    "color": "blue",
+    "price": 44.0,
+    "description": "Breathable linen shirt with a relaxed fit. Cool in warm weather.",
+    "tags": [
+      "linen",
+      "summer",
+      "relaxed"
+    ],
+    "image": "/images/p034.svg",
+    "variants": [
+      {
+        "size": "S",
+        "stock": 5
+      },
+      {
+        "size": "M",
+        "stock": 2
+      },
+      {
+        "size": "L",
+        "stock": 6
+      },
+      {
+        "size": "XL",
+        "stock": 1
+      }
+    ]
+  },
+  {
+    "id": "p035",
+    "name": "Ash Wool Sweater",
+    "category": "clothing",
+    "subcategory": "sweater",
+    "gender": "unisex",
+    "color": "grey",
+    "price": 59.0,
+    "description": "Wool-blend crew-neck sweater with ribbed cuffs. Warm for winter.",
+    "tags": [
+      "wool",
+      "winter",
+      "warm"
+    ],
+    "image": "/images/p035.svg",
+    "variants": [
+      {
+        "size": "S",
+        "stock": 1
+      },
+      {
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "size": "L",
+        "stock": 3
+      },
+      {
+        "size": "XL",
+        "stock": 4
+      }
+    ]
+  },
+  {
+    "id": "p036",
+    "name": "Rose Knit Sweater",
+    "category": "clothing",
+    "subcategory": "sweater",
+    "gender": "women",
+    "color": "pink",
+    "price": 69.99,
+    "description": "Soft cotton knit sweater with a loose fit. Cozy for cool days.",
+    "tags": [
+      "knit",
+      "cozy",
+      "autumn"
+    ],
+    "image": "/images/p036.svg",
+    "variants": [
+      {
+        "size": "S",
+        "stock": 4
+      },
+      {
+        "size": "M",
+        "stock": 5
+      },
+      {
+        "size": "L",
+        "stock": 4
+      },
+      {
+        "size": "XL",
+        "stock": 0
+      }
+    ]
+  },
+  {
+    "id": "p037",
+    "name": "Poppy Wrap Dress",
+    "category": "clothing",
+    "subcategory": "dress",
+    "gender": "women",
+    "color": "red",
+    "price": 79.0,
+    "description": "Viscose wrap dress with a tie waist. Light for events and dinners.",
+    "tags": [
+      "party",
+      "viscose",
+      "summer"
+    ],
+    "image": "/images/p037.svg",
+    "variants": [
+      {
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "size": "M",
+        "stock": 3
+      },
+      {
+        "size": "L",
+        "stock": 5
+      },
+      {
+        "size": "XL",
+        "stock": 2
+      }
+    ]
+  },
+  {
+    "id": "p038",
+    "name": "Daisy Midi Dress",
+    "category": "clothing",
+    "subcategory": "dress",
+    "gender": "women",
+    "color": "yellow",
+    "price": 64.5,
+    "description": "Cotton midi dress with short sleeves. Easy summer day dress.",
+    "tags": [
+      "summer",
+      "cotton",
+      "casual"
+    ],
+    "image": "/images/p038.svg",
+    "variants": [
+      {
+        "size": "S",
+        "stock": 2
+      },
+      {
+        "size": "M",
+        "stock": 6
+      },
+      {
+        "size": "L",
+        "stock": 1
+      },
+      {
+        "size": "XL",
+        "stock": 0
+      }
+    ]
+  },
+  {
+    "id": "p039",
+    "name": "Sun Beach Shorts",
+    "category": "clothing",
+    "subcategory": "shorts",
+    "gender": "men",
+    "color": "yellow",
+    "price": 24.99,
+    "description": "Quick-dry swim shorts with an elastic waist. For beach and pool.",
+    "tags": [
+      "summer",
+      "beach",
+      "quick-dry"
+    ],
+    "image": "/images/p039.svg",
+    "variants": [
+      {
+        "size": "S",
+        "stock": 0
+      },
+      {
+        "size": "M",
+        "stock": 0
+      },
+      {
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "size": "XL",
+        "stock": 0
+      }
+    ]
+  },
+  {
+    "id": "p040",
+    "name": "Moss Chino Shorts",
+    "category": "clothing",
+    "subcategory": "shorts",
+    "gender": "men",
+    "color": "green",
+    "price": 27.5,
+    "description": "Cotton chino shorts with side pockets. Knee-length casual pair.",
+    "tags": [
+      "summer",
+      "cotton",
+      "casual"
+    ],
+    "image": "/images/p040.svg",
+    "variants": [
+      {
+        "size": "S",
+        "stock": 5
+      },
+      {
+        "size": "M",
+        "stock": 4
+      },
+      {
+        "size": "L",
+        "stock": 0
+      },
+      {
+        "size": "XL",
+        "stock": 3
+      }
+    ]
+  }
+]

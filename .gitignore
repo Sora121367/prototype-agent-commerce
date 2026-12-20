@@ -1,0 +1,19 @@
+# Python
+backend/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+backend/.env
+# Node
+node_modules/
+frontend/.next/
+frontend/out/
+*.tsbuildinfo
+next-env.d.ts
+.env.local
+!.env.local.example
+# IDE / local
+.idea/
+*.iml
+.claude/settings.local.json
+.DS_Store
